@@ -15,6 +15,12 @@ preprint:
 
 main:
   # --- 2027 ---
+  - title: "Beyond Correctness: Benchmarking and Improving API-Level Efficiency in LLM-Generated Code"
+    authors: Weifeng Sun, Siyao Yu, <strong><u>Jieke Shi</u></strong>, Chengyan Ma, Hongyan Li, Zhou Yang, Quanjun Zhang, Rubing Huang, David Lo, and Meng Yan
+    conference: 2027 41st AAAI Conference on Artificial Intelligence <strong>(AAAI'27)</strong>.
+    track: Main Technical Track
+    year: 2027
+
   - title: "Missing Security-Fix Backporting for GitHub Actions Workflows"
     authors: Chengyan Ma, <strong><u>Jieke Shi (&#128231; Corr.)</u></strong>, Ruidong Han, Weifeng Sun, Yuqing Niu, Yunbo Lyu, Zhou Yang, and David Lo
     conference: 2027 IEEE/ACM 49th International Conference on Software Engineering <strong>(ICSE'27)</strong>.
