@@ -33,6 +33,8 @@ main:
     authors: Junda He, Xiangyu Shan, <strong><u>Jieke Shi</u></strong>, Yunbo Lyu, Gou Tan, Xiuwei Shang, Zhou Yang, Christoph Treude, and David Lo
     conference: 2027 IEEE/ACM 49th International Conference on Software Engineering <strong>(ICSE'27)</strong>.
     track: Research Track
+    pdf: https://arxiv.org/abs/2611.40719
+    code: https://github.com/JundaHe/ICSE2027-When-Agreement-Hides-Disagreement
     year: 2027
 
   # --- 2026 ---
